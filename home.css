@@ -1,0 +1,342 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 8%;
+
+    background:rgba(15,23,42,0.95);
+
+    backdrop-filter:blur(10px);
+
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:800;
+
+    background:linear-gradient(90deg,#00d4ff,#7b2cff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#00d4ff;
+}
+
+/* HERO */
+
+.hero{
+    height:85vh;
+
+    background:url("Gemini_Generated_Image_knslxrknslxrknsl.png")
+    center/cover;
+
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    color:#cbd5e1;
+    margin-bottom:40px;
+}
+
+
+/* SEARCH */
+
+.search-input{
+    margin-top:20px;
+
+    width:700px;
+    max-width:90vw;
+
+    display:flex;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:12px;
+
+    overflow:hidden;
+}
+
+.search-input input{
+    flex:1;
+
+    border:none;
+    outline:none;
+
+    background:transparent;
+
+    color:white;
+
+    padding:16px 20px;
+}
+
+.search-input input::placeholder{
+    color:#94a3b8;
+}
+
+.search-input button{
+    border:none;
+    cursor:pointer;
+
+    padding:16px 30px;
+
+    color:white;
+    font-weight:600;
+
+    background:linear-gradient(
+    135deg,
+    #00d4ff,
+    #7b2cff
+    );
+}
+
+/* CONTENT */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:2rem;
+}
+
+/* GAME CARD */
+
+.games-container{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.game-card{
+    display:flex;
+
+    background:#1e293b;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    transition:.3s;
+}
+
+.game-card:hover{
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 10px 25px rgba(0,212,255,.15);
+}
+
+.game-card img{
+    width:280px;
+    height:180px;
+    object-fit:cover;
+}
+
+.game-info{
+    padding:25px;
+}
+
+.game-info h3{
+    margin-bottom:10px;
+}
+
+.genre{
+    display:inline-block;
+
+    background:#334155;
+
+    padding:5px 12px;
+
+    border-radius:5px;
+
+    margin-bottom:15px;
+
+    font-size:14px;
+}
+
+.game-info p{
+    color:#cbd5e1;
+    line-height:1.7;
+}
+
+/* TABLE */
+
+.table-wrapper{
+    margin-top:40px;
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:#1e293b;
+
+    border-radius:12px;
+
+    overflow:hidden;
+}
+
+thead{
+    background:#111827;
+}
+
+th{
+    padding:16px;
+    text-align:left;
+}
+
+td{
+    padding:14px 16px;
+    color:#cbd5e1;
+}
+
+tbody tr{
+    border-bottom:1px solid rgba(255,255,255,.05);
+}
+
+tbody tr:hover{
+    background:#263447;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+
+    padding:40px;
+
+    background:#020617;
+
+    margin-top:60px;
+}
+
+footer p{
+    color:#94a3b8;
+    margin-top:10px;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#00d4ff;
+    border-radius:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h1{
+        font-size:2.2rem;
+    }
+
+    .game-card{
+        flex-direction:column;
+    }
+
+    .game-card img{
+        width:100%;
+    }
+
+    .search-input{
+        flex-direction:column;
+        gap:10px;
+        background:none;
+        border:none;
+    }
+
+    .search-input input{
+        background:#1e293b;
+        border-radius:10px;
+    }
+
+    .search-input button{
+        border-radius:10px;
+    }
+}
